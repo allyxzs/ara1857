@@ -1,0 +1,43 @@
+{
+  "max_km_day": 85,
+  "load_kg": 14,
+  "rider_kg": 72,
+  "items": [
+    {
+      "name": "Valley start",
+      "km": 72,
+      "climb_m": 640,
+      "surface": "paved"
+    },
+    {
+      "name": "River gravel",
+      "km": 64,
+      "climb_m": 420,
+      "surface": "gravel"
+    },
+    {
+      "name": "Pass day",
+      "km": 58,
+      "climb_m": 1380,
+      "surface": "paved"
+    },
+    {
+      "name": "Lake shore",
+      "km": 81,
+      "climb_m": 310,
+      "surface": "mixed"
+    },
+    {
+      "name": "Forest track",
+      "km": 69,
+      "climb_m": 780,
+      "surface": "gravel"
+    },
+    {
+      "name": "Home stretch",
+      "km": 76,
+      "climb_m": 450,
+      "surface": "paved"
+    }
+  ]
+}
